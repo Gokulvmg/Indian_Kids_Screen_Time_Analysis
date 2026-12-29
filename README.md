@@ -1,11 +1,13 @@
-📊 Indian Kids Screen Time Analysis
-#📌 Project Overview
+**📊 Indian Kids Screen Time Analysis**
 
+
+#📌 Project Overview
 This project analyzes the screen time habits of Indian kids based on factors such as urban vs rural lifestyle, devices used, and health impacts.
 The goal is to perform Exploratory Data Analysis (EDA) and extract meaningful insights.
 Analyzing screen time patterns among Indian children across urban-rural contexts using Exploratory Data Analysis with Python.
 
 ⚙️ Dataset
+
 File name: Indian_Kids_Screen_Time.csv
 Columns include:
 Age → Age of child
@@ -17,9 +19,11 @@ Health_Impacts → Issues (eye strain, sleep disturbance, etc.)
 
 🛠️ Tech Stack
 Python 🐍
+
 Libraries: pandas, numpy, matplotlib, seaborn
 
 📊 EDA Workflow
+
 Data loading & inspection
 Data cleaning (missing values, duplicates, outliers)
 Univariate analysis (screen time, devices, demographics)
@@ -28,6 +32,7 @@ Visualization with Seaborn/Matplotlib
 Insights & key findings
 
 ✅ Key Findings
+
 Urban kids generally spend more screen time than rural kids.
 Mobile phones are the most used devices.
 High screen time is linked to eye strain and sleep issues.
