@@ -1,38 +1,57 @@
-**📊 Indian Kids Screen Time Analysis**
+<div align="center">
 
+# Indian Kids Screen Time Analysis
 
-#📌 Project Overview
-This project analyzes the screen time habits of Indian kids based on factors such as urban vs rural lifestyle, devices used, and health impacts.
-The goal is to perform Exploratory Data Analysis (EDA) and extract meaningful insights.
-Analyzing screen time patterns among Indian children across urban-rural contexts using Exploratory Data Analysis with Python.
+**Exploratory Data Analysis (EDA) on screen time habits, urban-rural divides, device usage, and health impacts among Indian children.**
 
-⚙️ Dataset
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](#tech-stack)
+[![pandas](https://img.shields.io/badge/pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)](#tech-stack)
+[![NumPy](https://img.shields.io/badge/NumPy-Numerical-013243?logo=numpy&logoColor=white)](#tech-stack)
+[![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4C72B0)](#tech-stack)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-Plots-11557C)](#tech-stack)
 
-File name: Indian_Kids_Screen_Time.csv
-Columns include:
-Age → Age of child
-Gender → Male/Female
-Urban_or_Rural → Living environment
-Primary_Device → Device used most
-Avg_Daily_Screen_Time_hr → Daily screen time (hours)
-Health_Impacts → Issues (eye strain, sleep disturbance, etc.)
+[Overview](#-overview) • [Dataset](#-dataset) • [EDA Workflow](#-eda-workflow) • [Key Findings](#-key-findings)
 
-🛠️ Tech Stack
-Python 🐍
+</div>
 
-Libraries: pandas, numpy, matplotlib, seaborn
+---
 
-📊 EDA Workflow
+## Overview
 
-Data loading & inspection
-Data cleaning (missing values, duplicates, outliers)
-Univariate analysis (screen time, devices, demographics)
-Bivariate analysis (Urban vs Rural, gender vs devices)
-Visualization with Seaborn/Matplotlib
-Insights & key findings
+This project examines screen time patterns among children in India using **Exploratory Data Analysis (EDA)** in Python. It compares urban and rural lifestyles, primary devices, demographic splits, and reported health impacts to surface actionable behavioral trends.
 
-✅ Key Findings
+## Tech Stack
 
-Urban kids generally spend more screen time than rural kids.
-Mobile phones are the most used devices.
-High screen time is linked to eye strain and sleep issues.
+| Layer | Tools |
+| :--- | :--- |
+| **Language** | Python |
+| **Data Wrangling** | `pandas`, `numpy` |
+| **Visualization** | `matplotlib`, `seaborn` |
+
+## Dataset
+
+- **Source File**: `Indian_Kids_Screen_Time.csv`
+
+| Column | Description |
+| :--- | :--- |
+| `Age` | Age of the child |
+| `Gender` | Gender (`Male` / `Female`) |
+| `Urban_or_Rural` | Living environment classification |
+| `Primary_Device` | Most frequently used device |
+| `Avg_Daily_Screen_Time_hr` | Average daily screen time (in hours) |
+| `Health_Impacts` | Reported health issues (e.g., eye strain, sleep disturbance) |
+
+## EDA Workflow
+
+1. **Data Loading & Inspection** — Schema checks, shape, summary statistics, and dtype audit.
+2. **Data Cleaning** — Handling missing values, deduplication, and outlier checks.
+3. **Univariate Analysis** — Distributions of screen time, primary devices, and demographics.
+4. **Bivariate Analysis** — Cross-cuts such as urban vs. rural usage and gender vs. device preference.
+5. **Visualization** — Multi-panel charts built with `matplotlib` and `seaborn`.
+6. **Insights & Reporting** — Synthesis of findings and risk patterns.
+
+## Key Findings
+
+- **Urban vs. Rural Gap**: Children in urban areas generally record higher daily screen time than those in rural areas.
+- **Device Dominance**: Mobile phones are the most widely used primary devices.
+- **Health Correlation**: Elevated screen time aligns with reported eye strain and sleep disturbances.
